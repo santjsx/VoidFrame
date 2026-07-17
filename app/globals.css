@@ -1,0 +1,207 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink-950: #0A0E14;
+  --color-violet-950: #1B1330;
+  --color-signal-teal: #3ECFB2;
+  --color-ember-gold: #E8B86D;
+  --color-fog-100: #EDEFF3;
+  --color-slate-400: #8A93A6;
+
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-mono: var(--font-mono);
+
+  --ease-confident: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-settle: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+:root {
+  --background: #0A0E14;
+  --foreground: #EDEFF3;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0E14;
+}
+::-webkit-scrollbar-thumb {
+  background: #1B1330;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3ECFB2;
+}
+
+/* Hide native scrollbar if needed or customize */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overflow: clip;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+/* Signature Ambient Background Elements */
+.ambient-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+  background-color: #0A0E14;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.ambient-blob-1 {
+  position: absolute;
+  width: 60vw;
+  height: 60vw;
+  max-width: 600px;
+  max-height: 600px;
+  top: -10%;
+  left: -10%;
+  background: radial-gradient(circle, rgba(27, 19, 48, 0.6) 0%, transparent 70%);
+  filter: blur(80px);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.ambient-blob-2 {
+  position: absolute;
+  width: 50vw;
+  height: 50vw;
+  max-width: 500px;
+  max-height: 500px;
+  bottom: 10%;
+  right: -5%;
+  background: radial-gradient(circle, rgba(62, 207, 178, 0.08) 0%, transparent 70%);
+  filter: blur(80px);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.ambient-blob-3 {
+  position: absolute;
+  width: 45vw;
+  height: 45vw;
+  max-width: 450px;
+  max-height: 450px;
+  top: 40%;
+  left: 30%;
+  background: radial-gradient(circle, rgba(232, 184, 109, 0.04) 0%, transparent 70%);
+  filter: blur(100px);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+
+/* Scrollytelling Custom Layout Classes */
+.scroll-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  z-index: 10;
+}
+
+.glow-border {
+  border: 1px solid rgba(237, 239, 243, 0.05);
+  background: rgba(10, 14, 20, 0.7);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5), inset 0 1px 1px rgba(255, 255, 255, 0.05);
+  transition: border-color 0.5s var(--ease-confident);
+}
+
+.glow-border:hover {
+  border-color: rgba(62, 207, 178, 0.2);
+}
+
+/* Premium Mouse-Following Spotlight Border */
+.spotlight-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.spotlight-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px; /* border thickness */
+  background: radial-gradient(
+    300px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgba(62, 207, 178, 0.25),
+    rgba(232, 184, 109, 0.08) 30%,
+    transparent 60%
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 2;
+}
+
+.spotlight-card:hover::before {
+  opacity: 1;
+}
+
+/* Custom Text Masking Reveal */
+.text-mask-wrapper {
+  overflow: hidden;
+  display: inline-block;
+  vertical-align: bottom;
+}
+
+.text-mask-child {
+  display: inline-block;
+  transform: translateY(100%);
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+/* SVG Pulse wave & Waveform animations */
+@keyframes audio-wave {
+  0%, 100% { height: 10%; }
+  50% { height: 100%; }
+}
+
+.audio-bar {
+  animation: audio-wave 1.2s ease-in-out infinite;
+}
+
+.audio-bar:nth-child(2) { animation-delay: 0.15s; }
+.audio-bar:nth-child(3) { animation-delay: 0.3s; }
+.audio-bar:nth-child(4) { animation-delay: 0.45s; }
+.audio-bar:nth-child(5) { animation-delay: 0.2s; }
+.audio-bar:nth-child(6) { animation-delay: 0.35s; }
+.audio-bar:nth-child(7) { animation-delay: 0.1s; }
+
