@@ -143,9 +143,13 @@ export function HeroSection() {
   return (
     <section
       ref={containerRef}
-      className="relative flex min-h-screen w-full flex-col items-center justify-center px-6 text-center select-none"
+      className="relative flex min-h-screen w-full flex-col items-center justify-between px-6 pt-24 pb-8 text-center select-none"
     >
-      <div className="z-10 max-w-5xl flex flex-col items-center gap-2">
+      {/* Top Spacer for header clearance */}
+      <div className="h-4 sm:h-6" />
+
+      {/* Main Hero Content */}
+      <div className="z-10 max-w-5xl flex flex-col items-center gap-2 my-auto py-6">
         {/* Eyebrow */}
         <span
           ref={eyebrowRef}
@@ -189,7 +193,7 @@ export function HeroSection() {
           onClick={handleScrollClick}
           onMouseMove={handleMouseMove}
           onMouseLeave={handleMouseLeave}
-          className="group mt-10 inline-flex items-center gap-3 rounded-full border border-ember-gold bg-ember-gold/10 px-8 py-3.5 font-sans text-sm font-semibold text-ember-gold shadow-[0_0_20px_rgba(232,184,109,0.12)] transition-all duration-300 hover:bg-ember-gold hover:text-ink-950 hover:shadow-[0_0_30px_rgba(232,184,109,0.35)] focus-visible:outline-2 focus-visible:outline-ember-gold cursor-pointer"
+          className="group mt-8 sm:mt-10 inline-flex items-center gap-3 rounded-full border border-ember-gold bg-ember-gold/10 px-8 py-3.5 font-sans text-sm font-semibold text-ember-gold shadow-[0_0_20px_rgba(232,184,109,0.12)] transition-all duration-300 hover:bg-ember-gold hover:text-ink-950 hover:shadow-[0_0_30px_rgba(232,184,109,0.35)] focus-visible:outline-2 focus-visible:outline-ember-gold cursor-pointer"
         >
           {pageContent.hero.ctaText}
           <div className="w-6 h-6 rounded-full bg-ember-gold/10 group-hover:bg-ink-950/10 flex items-center justify-center transition-all duration-300">
@@ -202,7 +206,7 @@ export function HeroSection() {
       <div
         ref={scrollCueRef}
         onClick={handleScrollClick}
-        className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 cursor-pointer text-slate-400/60 hover:text-signal-teal transition-colors duration-300"
+        className="z-10 mt-6 flex flex-col items-center gap-2 cursor-pointer text-slate-400/60 hover:text-signal-teal transition-colors duration-300"
       >
         <span className="font-sans text-xs font-medium tracking-[0.18em] uppercase">Scroll to explore</span>
         <div className="relative h-10 w-6 rounded-full border-2 border-slate-400/40 flex items-start justify-center p-1">
