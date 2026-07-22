@@ -202,7 +202,7 @@ export function HeroSection() {
       <div
         ref={scrollCueRef}
         onClick={handleScrollClick}
-        className="absolute bottom-10 flex flex-col items-center gap-2 cursor-pointer text-slate-400/60 hover:text-signal-teal transition-colors duration-300"
+        className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 cursor-pointer text-slate-400/60 hover:text-signal-teal transition-colors duration-300"
       >
         <span className="font-mono text-xs tracking-widest uppercase">Scroll to explore</span>
         <div className="relative h-10 w-6 rounded-full border-2 border-slate-400/40 flex items-start justify-center p-1">
