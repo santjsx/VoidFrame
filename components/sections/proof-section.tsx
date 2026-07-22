@@ -85,7 +85,7 @@ export function ProofSection() {
       className="scroll-section flex w-full flex-col justify-center bg-ink-950 px-6 py-24 sm:px-12 md:px-24"
     >
       <div className="mx-auto w-full max-w-5xl">
-        <span className="font-mono text-xs font-semibold tracking-widest text-signal-teal uppercase">
+        <span className="font-sans text-xs font-semibold tracking-[0.18em] text-signal-teal uppercase">
           {proof.eyebrow}
         </span>
         <h2 className="mt-4 font-display text-3xl font-extrabold tracking-tight text-fog-100 sm:text-5xl md:text-6xl">
@@ -120,7 +120,7 @@ export function ProofSection() {
                     {metric.label}
                   </h3>
                 </div>
-                <p className="mt-4 font-mono text-xs leading-relaxed text-slate-400 border-t border-slate-400/10 pt-4">
+                <p className="mt-4 font-sans text-xs leading-relaxed text-slate-400 border-t border-slate-400/10 pt-4 font-medium">
                   {metric.description}
                 </p>
               </div>

@@ -136,7 +136,7 @@ export function CTASection() {
         <div className="grid grid-cols-1 gap-12 md:grid-cols-2">
           {/* Left Column: text content */}
           <div className="cta-header flex flex-col justify-center">
-            <span className="font-mono text-xs font-semibold tracking-widest text-signal-teal uppercase">
+            <span className="font-sans text-xs font-semibold tracking-[0.18em] text-signal-teal uppercase">
               {cta.eyebrow}
             </span>
             <h2 className="mt-4 font-display text-4xl font-extrabold tracking-tight text-fog-100 sm:text-5xl">
@@ -155,13 +155,13 @@ export function CTASection() {
             {status === "success" ? (
               <div className="flex flex-col items-center justify-center py-12 text-center">
                 <CheckCircle2 className="h-16 w-16 text-signal-teal" />
-                <h3 className="mt-6 font-display text-2xl font-bold text-fog-100">Project Initiated</h3>
-                <p className="mt-4 font-body text-sm text-slate-400 max-w-xs">
-                  Thank you. Your request has been successfully validated. We'll be in touch shortly.
+                <h3 className="mt-6 font-display text-2xl font-bold text-fog-100">Message Received</h3>
+                <p className="mt-4 font-body text-sm text-slate-400 max-w-xs leading-relaxed">
+                  Thanks for reaching out. We've received your inquiry and will get back to you within 24 hours.
                 </p>
                 <button
                   onClick={() => setStatus("idle")}
-                  className="mt-8 font-mono text-xs text-signal-teal border border-signal-teal/30 rounded-full px-4 py-2 hover:bg-signal-teal/10 transition-colors"
+                  className="mt-8 font-sans text-xs font-semibold text-signal-teal border border-signal-teal/30 rounded-full px-5 py-2.5 hover:bg-signal-teal/10 transition-colors"
                 >
                   Send another message
                 </button>
@@ -170,7 +170,7 @@ export function CTASection() {
               <form ref={formRef} onSubmit={handleSubmit} className="space-y-6">
                 {/* Name */}
                 <div className="cta-input-group flex flex-col gap-2">
-                  <label htmlFor="name" className="font-mono text-[10px] uppercase tracking-wider text-slate-400">
+                  <label htmlFor="name" className="font-sans text-xs font-semibold uppercase tracking-wider text-slate-400">
                     Full Name
                   </label>
                   <input
@@ -185,7 +185,7 @@ export function CTASection() {
 
                 {/* Email */}
                 <div className="cta-input-group flex flex-col gap-2">
-                  <label htmlFor="email" className="font-mono text-[10px] uppercase tracking-wider text-slate-400">
+                  <label htmlFor="email" className="font-sans text-xs font-semibold uppercase tracking-wider text-slate-400">
                     Email Address
                   </label>
                   <input
@@ -200,7 +200,7 @@ export function CTASection() {
 
                 {/* Message */}
                 <div className="cta-input-group flex flex-col gap-2">
-                  <label htmlFor="message" className="font-mono text-[10px] uppercase tracking-wider text-slate-400">
+                  <label htmlFor="message" className="font-sans text-xs font-semibold uppercase tracking-wider text-slate-400">
                     Project Details
                   </label>
                   <textarea
@@ -209,7 +209,7 @@ export function CTASection() {
                     required
                     rows={4}
                     className="w-full rounded-lg border border-slate-400/10 bg-ink-950/50 px-4 py-3 font-body text-sm text-fog-100 placeholder-slate-400/30 outline-none transition-all duration-300 focus:border-signal-teal/50 focus:bg-ink-950 resize-none"
-                    placeholder="Briefly describe your design constraints and timeline..."
+                    placeholder="Briefly describe your project, timeline, or design goals..."
                   />
                 </div>
 
@@ -228,12 +228,12 @@ export function CTASection() {
                   disabled={status === "loading"}
                   onMouseMove={handleButtonMouseMove}
                   onMouseLeave={handleButtonMouseLeave}
-                  className="cta-submit-btn group w-full flex items-center justify-center gap-2 rounded-lg bg-ember-gold px-6 py-4 font-mono text-sm font-bold text-ink-950 transition-all duration-300 hover:bg-[#F3C683] disabled:opacity-50 cursor-pointer"
+                  className="cta-submit-btn group w-full flex items-center justify-center gap-2 rounded-lg bg-ember-gold px-6 py-4 font-sans text-sm font-bold text-ink-950 shadow-[0_0_20px_rgba(232,184,109,0.2)] transition-all duration-300 hover:bg-[#F3C683] hover:shadow-[0_0_30px_rgba(232,184,109,0.4)] disabled:opacity-50 cursor-pointer"
                 >
                   {status === "loading" ? (
                     <>
                       <Loader2 className="h-4 w-4 animate-spin" />
-                      Validating Payload...
+                      Sending message...
                     </>
                   ) : (
                     <>

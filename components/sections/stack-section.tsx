@@ -53,8 +53,7 @@ export function StackSection() {
       className="scroll-section flex w-full flex-col justify-center bg-ink-950/60 px-6 py-24 sm:px-12 md:px-24"
     >
       <div className="mx-auto w-full max-w-5xl">
-        {/* Monospace Eyebrow in Gold */}
-        <span className="font-mono text-xs font-semibold tracking-widest text-ember-gold uppercase">
+        <span className="font-sans text-xs font-semibold tracking-[0.18em] text-ember-gold uppercase">
           {stack.eyebrow}
         </span>
         <h2 className="mt-4 font-display text-3xl font-extrabold tracking-tight text-fog-100 sm:text-5xl md:text-6xl">
@@ -64,7 +63,7 @@ export function StackSection() {
           The engineering stack that enables premium, fluid layouts at responsive scale.
         </p>
 
-        {/* Monospace Grid */}
+        {/* Stack Grid */}
         <div className="mt-16 grid grid-cols-1 gap-6 sm:grid-cols-2">
           {stack.items.map((item, idx) => (
             <div
@@ -75,14 +74,14 @@ export function StackSection() {
             >
               <div>
                 <div className="flex items-center justify-between">
-                  <span className="font-mono text-[10px] uppercase tracking-wider text-signal-teal">
+                  <span className="font-sans text-[11px] uppercase tracking-wider text-signal-teal font-semibold">
                     {item.category}
                   </span>
-                  <span className="font-mono text-xs text-slate-400/50">
+                  <span className="font-sans text-xs text-slate-400/60 font-medium">
                     {item.version}
                   </span>
                 </div>
-                <h3 className="mt-3 font-mono text-lg font-bold text-ember-gold">
+                <h3 className="mt-3 font-display text-xl font-extrabold text-ember-gold">
                   {item.name}
                 </h3>
                 <p className="mt-3 font-body text-sm leading-relaxed text-slate-400">

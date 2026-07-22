@@ -124,7 +124,7 @@ export function RevealSection() {
                     pointerEvents: idx === 0 || isReduced ? "auto" : "none",
                   }}
                 >
-                  <span className="font-mono text-xs font-semibold tracking-widest text-signal-teal uppercase">
+                  <span className="font-sans text-xs font-semibold tracking-[0.18em] text-signal-teal uppercase">
                     {panel.eyebrow}
                   </span>
                   <h3 className="mt-4 font-display text-3xl font-extrabold tracking-tight text-fog-100 md:text-5xl">
@@ -133,7 +133,7 @@ export function RevealSection() {
                   <p className="mt-6 font-body text-base leading-relaxed text-slate-400">
                     {panel.body}
                   </p>
-                  <div className="mt-8 font-mono text-sm font-medium text-ember-gold">
+                  <div className="mt-8 font-sans text-sm font-semibold text-ember-gold">
                     Key Metric: {panel.highlightText}
                   </div>
                 </div>
@@ -159,7 +159,7 @@ export function RevealSection() {
                       <span className="h-3 w-3 rounded-full bg-slate-400/20" />
                       <span className="h-3 w-3 rounded-full bg-slate-400/20" />
                     </div>
-                    <span className="font-mono text-xs text-slate-400/40">{panel.media.title}</span>
+                    <span className="font-sans text-xs text-slate-400/60 font-medium">{panel.media.title}</span>
                     <span className="w-12" />
                   </div>
 
@@ -168,11 +168,11 @@ export function RevealSection() {
                     {panel.media.type === "layout" && (
                       <div className="w-full max-w-md space-y-4">
                         <div className="grid grid-cols-3 gap-3">
-                          <div className="layout-badge-clamp h-16 rounded-lg border border-signal-teal/30 bg-signal-teal/5 flex flex-col justify-center items-center font-mono text-[10px] text-signal-teal font-semibold">
+                          <div className="layout-badge-clamp h-16 rounded-lg border border-signal-teal/30 bg-signal-teal/5 flex flex-col justify-center items-center font-sans text-[10px] text-signal-teal font-semibold">
                             <span>clamp()</span>
                             <Maximize2 className="h-4 w-4 mt-1 opacity-70" />
                           </div>
-                          <div className="col-span-2 h-16 rounded-lg border border-slate-400/10 bg-slate-400/5 flex items-center px-4 font-mono text-[10px] text-slate-400/60">
+                          <div className="col-span-2 h-16 rounded-lg border border-slate-400/10 bg-slate-400/5 flex items-center px-4 font-sans text-[10px] text-slate-400/60 font-medium">
                             grid-cols-12 gap-6
                           </div>
                         </div>
@@ -181,7 +181,7 @@ export function RevealSection() {
                           <div className="layout-box-resizable h-2 w-2/3 rounded bg-slate-400/10 mt-3" />
                           <div className="h-2 w-1/2 rounded bg-slate-400/10 mt-2" />
                         </div>
-                        <p className="font-mono text-xs text-slate-400/60 text-center">{panel.media.description}</p>
+                        <p className="font-sans text-xs text-slate-400/60 text-center font-medium">{panel.media.description}</p>
                       </div>
                     )}
 
@@ -258,7 +258,7 @@ export function RevealSection() {
             className={`mobile-panel-${idx} flex flex-col gap-6`}
           >
             <div>
-              <span className="font-mono text-xs font-semibold tracking-widest text-signal-teal uppercase">
+              <span className="font-sans text-xs font-semibold tracking-[0.18em] text-signal-teal uppercase">
                 {panel.eyebrow}
               </span>
               <h3 className="mt-3 font-display text-2xl font-extrabold tracking-tight text-fog-100">
@@ -267,7 +267,7 @@ export function RevealSection() {
               <p className="mt-4 font-body text-sm leading-relaxed text-slate-400">
                 {panel.body}
               </p>
-              <div className="mt-4 font-mono text-xs font-semibold text-ember-gold">
+              <div className="mt-4 font-sans text-xs font-semibold text-ember-gold">
                 Key Metric: {panel.highlightText}
               </div>
             </div>
@@ -275,10 +275,10 @@ export function RevealSection() {
             {/* Simulated Device Frame for mobile */}
             <div className="w-full rounded-xl glow-border overflow-hidden flex flex-col h-64">
               <div className="flex h-8 w-full items-center justify-between border-b border-slate-400/10 px-3 bg-ink-950/40">
-                <span className="font-mono text-[10px] text-slate-400/40">{panel.media.title}</span>
+                <span className="font-sans text-[10px] text-slate-400/60 font-medium">{panel.media.title}</span>
               </div>
               <div className="flex flex-1 items-center justify-center p-4 bg-ink-950/20">
-                <p className="font-mono text-xs text-slate-400/60 text-center">{panel.media.description}</p>
+                <p className="font-sans text-xs text-slate-400/60 text-center font-medium">{panel.media.description}</p>
               </div>
             </div>
           </div>

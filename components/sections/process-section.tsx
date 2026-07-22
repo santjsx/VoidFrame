@@ -79,7 +79,7 @@ export function ProcessSection() {
           <div ref={trackRef} className="flex flex-row items-center gap-12 px-24 select-none">
             {/* Lead Card */}
             <div className="w-[450px] shrink-0">
-              <span className="font-mono text-xs font-semibold tracking-widest text-signal-teal uppercase">
+              <span className="font-sans text-xs font-semibold tracking-[0.18em] text-signal-teal uppercase">
                 {process.eyebrow}
               </span>
               <h2 className="mt-4 font-display text-5xl font-extrabold tracking-tight text-fog-100 sm:text-6xl">
@@ -110,7 +110,7 @@ export function ProcessSection() {
 
                 <ul className="mt-8 space-y-3 border-t border-slate-400/10 pt-6">
                   {step.details.map((detail, dIdx) => (
-                    <li key={dIdx} className="flex items-center gap-2 font-mono text-xs text-slate-400">
+                    <li key={dIdx} className="flex items-center gap-2 font-sans text-xs font-medium text-slate-300">
                       <CheckCircle className="h-3.5 w-3.5 text-signal-teal shrink-0" />
                       {detail}
                     </li>
@@ -127,7 +127,7 @@ export function ProcessSection() {
 
       {/* MOBILE / TABLET VIEW: VERTICAL FLOW */}
       <div className="block lg:hidden px-6 py-20 max-w-5xl mx-auto">
-        <span className="font-mono text-xs font-semibold tracking-widest text-signal-teal uppercase">
+        <span className="font-sans text-xs font-semibold tracking-[0.18em] text-signal-teal uppercase">
           {process.eyebrow}
         </span>
         <h2 className="mt-4 font-display text-3xl font-extrabold tracking-tight text-fog-100 sm:text-5xl">
@@ -153,7 +153,7 @@ export function ProcessSection() {
                 </div>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 border-t border-slate-400/10 pt-4 w-full">
                   {step.details.map((detail, dIdx) => (
-                    <li key={dIdx} className="flex items-center gap-2 font-mono text-xs text-slate-400">
+                    <li key={dIdx} className="flex items-center gap-2 font-sans text-xs font-medium text-slate-300">
                       <CheckCircle className="h-3 w-3 text-signal-teal shrink-0" />
                       {detail}
                     </li>

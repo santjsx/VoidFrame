@@ -149,9 +149,9 @@ export function HeroSection() {
         {/* Eyebrow */}
         <span
           ref={eyebrowRef}
-          className="font-mono text-xs font-semibold tracking-widest text-signal-teal uppercase"
+          className="font-sans text-xs font-semibold tracking-[0.2em] text-signal-teal uppercase"
         >
-          Voidframe // 001
+          MOTION ENGINEERING STUDIO
         </span>
 
         {/* Title */}
@@ -189,7 +189,7 @@ export function HeroSection() {
           onClick={handleScrollClick}
           onMouseMove={handleMouseMove}
           onMouseLeave={handleMouseLeave}
-          className="group mt-10 inline-flex items-center gap-3 rounded-full border border-ember-gold bg-ember-gold/10 px-8 py-3.5 font-mono text-sm font-semibold text-ember-gold transition-colors duration-300 hover:bg-ember-gold hover:text-ink-950 focus-visible:outline-2 focus-visible:outline-ember-gold cursor-pointer"
+          className="group mt-10 inline-flex items-center gap-3 rounded-full border border-ember-gold bg-ember-gold/10 px-8 py-3.5 font-sans text-sm font-semibold text-ember-gold shadow-[0_0_20px_rgba(232,184,109,0.12)] transition-all duration-300 hover:bg-ember-gold hover:text-ink-950 hover:shadow-[0_0_30px_rgba(232,184,109,0.35)] focus-visible:outline-2 focus-visible:outline-ember-gold cursor-pointer"
         >
           {pageContent.hero.ctaText}
           <div className="w-6 h-6 rounded-full bg-ember-gold/10 group-hover:bg-ink-950/10 flex items-center justify-center transition-all duration-300">
@@ -204,7 +204,7 @@ export function HeroSection() {
         onClick={handleScrollClick}
         className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 cursor-pointer text-slate-400/60 hover:text-signal-teal transition-colors duration-300"
       >
-        <span className="font-mono text-xs tracking-widest uppercase">Scroll to explore</span>
+        <span className="font-sans text-xs font-medium tracking-[0.18em] uppercase">Scroll to explore</span>
         <div className="relative h-10 w-6 rounded-full border-2 border-slate-400/40 flex items-start justify-center p-1">
           <div className="h-2 w-1.5 rounded-full bg-slate-400/60 animate-bounce mt-1" />
         </div>

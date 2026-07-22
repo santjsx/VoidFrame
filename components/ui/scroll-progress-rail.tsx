@@ -53,7 +53,7 @@ export function ScrollProgressRail() {
   return (
     <div className="fixed left-6 top-1/2 z-50 hidden -translate-y-1/2 flex-col items-center gap-6 lg:flex">
       {/* Current Index */}
-      <span className="font-mono text-xs font-medium tracking-widest text-ember-gold transition-all duration-300">
+      <span className="font-sans text-xs font-semibold tracking-widest text-ember-gold transition-all duration-300">
         {activeSection}
       </span>
 
@@ -67,7 +67,7 @@ export function ScrollProgressRail() {
       </div>
 
       {/* Max Index */}
-      <span className="font-mono text-xs tracking-widest text-slate-400/50">
+      <span className="font-sans text-xs font-medium tracking-widest text-slate-400/50">
         07
       </span>
     </div>

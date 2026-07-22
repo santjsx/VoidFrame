@@ -151,7 +151,7 @@ export function ProblemSection() {
     >
       <div className="mx-auto w-full max-w-5xl">
         {/* Section Index Label */}
-        <span className="font-mono text-xs font-semibold tracking-widest text-signal-teal uppercase">
+        <span className="font-sans text-xs font-semibold tracking-[0.18em] text-signal-teal uppercase">
           {pageContent.context.eyebrow}
         </span>
 
@@ -190,7 +190,7 @@ export function ProblemSection() {
             >
               0%
             </span>
-            <p className="font-mono text-sm leading-relaxed text-slate-400">
+            <p className="font-sans text-sm leading-relaxed text-slate-400 font-normal">
               {pageContent.context.stat.label}
             </p>
           </div>
